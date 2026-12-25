@@ -1,6 +1,6 @@
 # ESP32 Deep Sleep Time-Aligned Logger (2-Minute Interval)
 
-## 📝 Overview
+##  Overview
 
 This Arduino sketch runs on an ESP32 microcontroller to periodically **read the ESP32’s internal temperature sensor register** and report the result via email. The primary objective of the project is to achieve **ultra-low power operation** using the ESP32’s **Deep Sleep** mode while maintaining **strict alignment to real-world clock boundaries** for data logging.
 
@@ -11,7 +11,7 @@ The system is designed to wake and evaluate logging conditions **exactly on the 
 
 ---
 
-## 🔋 Key Design Features
+##  Key Design Features
 
 ### 1. Low-Power Operation (Deep Sleep)
 
@@ -71,7 +71,7 @@ This prevents re-alignment or schedule reset on every wake-up.
 
 ---
 
-## 🌡 Internal Temperature Sensor Behavior (Expected)
+## Internal Temperature Sensor Behavior (Expected)
 
 The sketch reads the ESP32’s internal temperature sensor using `temprature_sens_read()`.
 
@@ -93,7 +93,7 @@ As a result:
 
 ---
 
-## ⚠️ Timing Edge Case: Boundary Overrun
+## Timing Edge Case: Boundary Overrun
 
 Although the overall scheduling approach is sound, a known **edge condition** exists near time boundaries.
 
